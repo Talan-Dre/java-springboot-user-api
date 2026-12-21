@@ -1,19 +1,21 @@
-# 🔐 Full Stack Auth System
+# Java Spring Boot User API
 
-## 🚀 Features
-- User registration & login
-- Password hashing (BCrypt)
-- REST API (Spring Boot)
+RESTful User management API built with **Java 21**, **Spring Boot 3**, **Spring Data JPA**, **Bean Validation**, and **OpenAPI/Swagger UI**.
 
-## 🛠 Tech Stack
-- Java (Spring Boot)
-- React
-- MySQL
+## Endpoints
+- `GET /api/users` — List all users
+- `GET /api/users/{id}` — Fetch user by ID
+- `POST /api/users` — Create a user (validates unique email)
+- `PUT /api/users/{id}` — Update user details
+- `DELETE /api/users/{id}` — Delete a user
+- `GET /swagger-ui.html` — Interactive API docs
 
-## ▶️ How to Run
+## Run with Docker Compose
+```bash
+docker compose up --build
+```
 
-Backend:
-mvn spring-boot:run
-
-Frontend:
-npm start
+## Run Tests
+```bash
+mvn test
+```
