@@ -11,13 +11,13 @@
     <description>RESTful User CRUD API built with Spring Boot, JPA, validation, OpenAPI, and Docker</description>
 
     <properties>
-    <java.version>21</java.version>
-    <maven.compiler.source>21</maven.compiler.source>
-    <maven.compiler.target>21</maven.compiler.target>
-    <maven.compiler.release>21</maven.compiler.release>
-    <spring-boot.version>3.4.1</spring-boot.version>
-    <springdoc.version>2.7.0</springdoc.version>
-</properties>
+        <java.version>21</java.version>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.release>21</maven.compiler.release>
+        <spring-boot.version>3.4.1</spring-boot.version>
+        <springdoc.version>2.7.0</springdoc.version>
+    </properties>
 
     <dependencyManagement>
         <dependencies>
@@ -68,6 +68,16 @@
 
     <build>
         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <source>21</source>
+                    <target>21</target>
+                    <release>21</release>
+                </configuration>
+            </plugin>
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
